@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for best UI experience */
+body {
+  @apply bg-gradient-to-br from-blue-100 to-blue-200 min-h-screen font-sans;
+}
+
+input, select, button {
+  @apply focus:outline-none focus:ring-2 focus:ring-blue-400 transition;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e0e7ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 8px;
+}
